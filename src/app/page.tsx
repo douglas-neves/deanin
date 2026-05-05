@@ -18,7 +18,7 @@ export default function Home() {
             <a href="#pacotes">Pacotes</a>
             <a href="#contato">Contato</a>
           </div>
-          <a href="#agendar" className="btn btn-primary nav-cta">
+          <a href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer" className="btn btn-primary nav-cta">
             Agendar <span className="arrow">→</span>
           </a>
           <button className="burger" aria-label="Menu">
@@ -45,7 +45,7 @@ export default function Home() {
               cuidar de você por inteiro.
             </p>
             <div className="hero-ctas reveal">
-              <a href="#agendar" className="btn btn-primary">
+              <a href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer" className="btn btn-primary">
                 Agende seu horário <span className="arrow">→</span>
               </a>
               <a href="#salao" className="btn btn-secondary">
@@ -325,7 +325,7 @@ export default function Home() {
                 <span className="clinic-tag">Hidratação</span>
                 <span className="clinic-tag">Glow</span>
               </div>
-              <a className="btn btn-secondary" href="#agendar">
+              <a className="btn btn-secondary" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Agendar avaliação <span className="arrow">→</span>
               </a>
             </div>
@@ -350,7 +350,7 @@ export default function Home() {
                 <span className="clinic-tag">Drenagem</span>
                 <span className="clinic-tag">Pós-operatório</span>
               </div>
-              <a className="btn btn-secondary" href="#agendar">
+              <a className="btn btn-secondary" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Agendar avaliação <span className="arrow">→</span>
               </a>
             </div>
@@ -375,7 +375,7 @@ export default function Home() {
                 <span className="clinic-tag">Preenchedores</span>
                 <span className="clinic-tag">Bioestimulador</span>
               </div>
-              <a className="btn btn-secondary" href="#agendar">
+              <a className="btn btn-secondary" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Agendar avaliação <span className="arrow">→</span>
               </a>
             </div>
@@ -400,7 +400,7 @@ export default function Home() {
                 <span className="clinic-tag">Não-invasivo</span>
                 <span className="clinic-tag">Tecnologia</span>
               </div>
-              <a className="btn btn-secondary" href="#agendar">
+              <a className="btn btn-secondary" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Agendar avaliação <span className="arrow">→</span>
               </a>
             </div>
@@ -605,7 +605,7 @@ export default function Home() {
                 para desenhar a sua experiência ponto a ponto.
               </p>
             </div>
-            <a className="btn btn-white" href="#agendar">
+            <a className="btn btn-white" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
               Agendar degustação <span className="arrow">→</span>
             </a>
           </div>
@@ -640,7 +640,6 @@ export default function Home() {
               "photo-1616394584738-fc6e612e71b9",
               "photo-1544161515-4ab6ce6db874",
               "photo-1595476108010-b4d1f102b1b1",
-              "photo-1519741497674-611481863552",
             ].map((id) => (
               <a key={id} className="masonry-item reveal" href="#">
                 <img
@@ -713,7 +712,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <a className="btn btn-secondary" href="#agendar">
+              <a className="btn btn-secondary" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Escolher pacote <span className="arrow">→</span>
               </a>
             </article>
@@ -751,7 +750,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <a className="btn btn-primary" href="#agendar">
+              <a className="btn btn-primary" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Escolher pacote <span className="arrow">→</span>
               </a>
             </article>
@@ -788,7 +787,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <a className="btn btn-secondary" href="#agendar">
+              <a className="btn btn-secondary" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Escolher pacote <span className="arrow">→</span>
               </a>
             </article>
@@ -888,7 +887,7 @@ export default function Home() {
               uma venda.
             </p>
             <div className="reveal">
-              <a className="btn btn-white" href="#">
+              <a className="btn btn-white" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer">
                 Agendar agora <span className="arrow">→</span>
               </a>
             </div>
@@ -919,7 +918,7 @@ export default function Home() {
                   <path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7Z" />
                   <circle cx="12" cy="9" r="2.5" />
                 </svg>
-                Rua das Acácias, 742 · São Paulo
+                Av. Santo Antônio, 3870
               </div>
               <div className="cta-meta-item">
                 <svg
@@ -932,7 +931,7 @@ export default function Home() {
                 >
                   <path d="M22 16.92V21a1 1 0 0 1-1.1 1A19 19 0 0 1 2 3.1 1 1 0 0 1 3 2h4.09a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.3 1L7 9.5a16 16 0 0 0 7.5 7.5l1.75-1.75a1 1 0 0 1 1-.3l4 1a1 1 0 0 1 .75 1Z" />
                 </svg>
-                (11) 4004-4004
+                (14) 99672-0167
               </div>
             </div>
           </div>
@@ -955,7 +954,7 @@ export default function Home() {
                 Beleza, cuidado e estética avançada num só lugar — desde 2013.
               </p>
               <div className="socials">
-                <a href="#" className="social" aria-label="Instagram">
+                <a href="https://www.instagram.com/deaninbelezaestetica/" className="social" aria-label="Instagram">
                   <svg
                     width="16"
                     height="16"
@@ -969,7 +968,7 @@ export default function Home() {
                     <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
                   </svg>
                 </a>
-                <a href="#" className="social" aria-label="WhatsApp">
+                <a href="https://wa.me/5514996720167" target="_blank" rel="noopener noreferrer" className="social" aria-label="WhatsApp">
                   <svg
                     width="16"
                     height="16"
@@ -982,7 +981,7 @@ export default function Home() {
                     <path d="M8 10c.5 3 2.5 5 5.5 6l1.5-1.5 2 1-.5 2c-4 0-9-5-9-9l2-.5 1 2L8 10Z" />
                   </svg>
                 </a>
-                <a href="#" className="social" aria-label="Facebook">
+                <a href="https://www.facebook.com/bydeanin" className="social" aria-label="Facebook">
                   <svg
                     width="16"
                     height="16"
@@ -1047,11 +1046,9 @@ export default function Home() {
                 </li>
               </ul>
               <p className="info" style={{ marginTop: 20 }}>
-                Rua das Acácias, 742
+                Av. Santo Antônio, 3870
                 <br />
-                Jardins · São Paulo · SP
-                <br />
-                (11) 4004-4004
+                (14) 99672-0167
               </p>
             </div>
           </div>
@@ -1065,7 +1062,7 @@ export default function Home() {
         </div>
       </footer>
 
-      <a className="whats" href="#" aria-label="WhatsApp">
+      <a className="whats" href="https://wa.me/5514996720167?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
           <path d="M20.52 3.48A11.9 11.9 0 0 0 12.05 0C5.46 0 .1 5.36.1 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.58 0 11.94-5.36 11.94-11.95 0-3.19-1.24-6.19-3.48-8.4ZM12.05 21.8a9.85 9.85 0 0 1-5.02-1.38l-.36-.21-3.7.97.99-3.61-.23-.37a9.87 9.87 0 0 1-1.51-5.25c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.9a9.85 9.85 0 0 1 2.9 7.02c0 5.46-4.45 9.83-9.99 9.83Zm5.44-7.38c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.08-.3-.15-1.26-.46-2.4-1.48a9.05 9.05 0 0 1-1.67-2.07c-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.88 1.22 3.08c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.71.22 1.36.19 1.88.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
         </svg>
